@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-99 -2 198 564">
+  <rect x="-55" y="-1" width="110" height="562" fill="white" stroke="black" stroke-width="2"/>
+  <circle cy="170" r="36" fill="white" stroke="black" stroke-width="2"/>
+  <circle cy="282" r="36" fill="white" stroke="black" stroke-width="2"/>
+  <circle cy="394" r="37"/>
+  <path d="M42 348A56 56 0 0 0 42 236 56 56 0 0 0 42 124 56 56 0 0 0 42 12M-42 348A56 56 0 0 0 -42 460M48 6 42 12 48 18M-48 454-42 460-48 466" fill="none" stroke="black" stroke-width="2"/>
+
+  <path d="M-34.6 272A36 36 0 1 0 34.6 272ZM-37 561V405.7A39 39 0 0 0 37 405.7V561Z"/>
+
+  <text y="16" text-anchor="middle">ἡρώων</text>
+  <text y="64" text-anchor="middle">Ζεύς</text>
+  <text y="128" text-anchor="middle">χρύσεος</text>
+  <text y="176" text-anchor="middle">Ἀπόλλων</text>
+  <text y="240" text-anchor="middle">ἀργύρεος</text>
+  <text y="288" text-anchor="middle" fill="white">Ἄρτεμις</text>
+  <text y="352" text-anchor="middle">σιδήρεος</text>
+  <text y="400" text-anchor="middle" fill="white">Λητώ</text>
+  <text y="464" text-anchor="middle" fill="white">χάλκεος</text>
+  <text y="512" text-anchor="middle" fill="white">Πύθων</text>
+</svg>
