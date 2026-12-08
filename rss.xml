@@ -1,4 +1,6 @@
-<rss version="2.0"><channel><title>Amissio Diary</title><link>https://amissio.net/</link><description>Latest entries in the Amissio diary.</description><pubDate>07 Dec 2026 09:54 MST</pubDate><ttl>1440</ttl><item><title>7 Dec 2026</title><guid isPermaLink="true">https://amissio.net/diary_2026.html#7dec</guid><pubDate>07 Dec 2026 00:00 MST</pubDate><description><![CDATA[<p>You know, I’ve been at this a long time, but I don't think I ever put two-and-two together that:
+<rss version="2.0"><channel><title>Amissio Diary</title><link>https://amissio.net/</link><description>Latest entries in the Amissio diary.</description><pubDate>08 Dec 2026 12:13 MST</pubDate><ttl>1440</ttl><item><title>7 Dec 2026: A Hint</title><guid isPermaLink="true">https://amissio.net/diary_2026.html#7dec2</guid><pubDate>07 Dec 2026 00:00 MST</pubDate><description><![CDATA[<p class=c><img src=art/hint.svg width=198 height=564 alt="">
+
+<p>A little hint, on the off chance it may be helpful to any studying the philosophical tradition. (But note: <a href=enneads.html#84387>all things that leave, return</a>; and <a href=enneads.html#47812>darkness doesn’t exist</a>.)]]></description></item><item><title>7 Dec 2026</title><guid isPermaLink="true">https://amissio.net/diary_2026.html#7dec</guid><pubDate>07 Dec 2026 00:00 MST</pubDate><description><![CDATA[<p>You know, I’ve been at this a long time, but I don’t think I ever put two-and-two together that:
 
 <ul>
 <li>Zeus is yang (characterized as strictly male),
@@ -15,15 +17,15 @@
  
 <p>To whoever has seen Eros hanging around on street corners:
 <br>he is a runaway from me. Informants will have a reward:
-<br>a kiss from Kupris herself; but if you bring him with you—
-<br>then you, stranger, will have <i>much more than just a kiss!</i>
+<br>a kiss from Kupris herself; but if you bring him with you,
+<br>stranger, then you will have <i>much more than just a kiss!</i>
 </blockquote>
 
 <p>(Kupris speaking. Moskhos, <i>Runaway Eros</i> 2–5.)]]></description></item><item><title>5 Dec 2026: The Wisest of the Greeks</title><guid isPermaLink="true">https://amissio.net/diary_2026.html#5dec</guid><pubDate>05 Dec 2026 00:00 MST</pubDate><description><![CDATA[<p>Asked, “who were the wisest of the Greeks?” I thought that the best answer would be to defer to Apollon, wiser by far than I:
 
 <ul>
 <li>Homeros (especially that of the <i>Odusseia</i>) [<i><a href=diary_2025.html#5jan2>The Contest of Homeros and Hesiodos</a>;</i> implied by Porphurios, <a href=diary_2022.html#eulogy><i>Life of Plotinos</i> §22</a>; <i>Greek Anthology</i> XIV 102]
-<li>Myson (one of the Seven; cf. Platon, <i>Protagoras</i> 343a) [Diogenes Laertios, <a href=https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/1/Myson*.html><i>The Lives and Opinions of Eminent Philosophers</i> I ix</a>]
+<li>Muson (one of the Seven; cf. Platon, <i>Protagoras</i> 343a) [Diogenes Laertios, <a href=https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/1/Myson*.html><i>The Lives and Opinions of Eminent Philosophers</i> I ix</a>]
 <li>Puthagoras [Iamblikhos <a href=diary_2022.html#pythia><i>on the Puthagorean Life</i> §5</a>; Porphurios, <a href=diary_2022.html#eulogy><i>Life of Plotinos</i> §22</a>]
 <li>Sokrates [Platon, <a href=diary_2022.html#sokrates><i>Apology</i> 21a</a>; Xenophon, <i>Apology</i>]
 <li>Platon [Porphurios, <a href=diary_2022.html#eulogy><i>Life of Plotinos</i> §22</a>]
@@ -92,8 +94,4 @@
 <br>implacable Nemesis.
 </blockquote>
 
-<p>(Pindaros, <i>Pythian Ode X</i> “for Hippokleas” 29b-30, 37–44a.)]]></description></item><item><title>30 Nov 2026</title><guid isPermaLink="true">https://amissio.net/diary_2026.html#30nov</guid><pubDate>30 Nov 2026 00:00 MST</pubDate><description><![CDATA[<p>Astronomically, the tropical zodiac is defined by the ecliptic axis, and the sidereal zodiac is defined by the galactic axis. Because of precession of the equinoxes, these drift relative to each other over time. A peculiarly nice arrangement, both mathematically (making these at right angles to each other) and philosophically (cf. Porphurios <i>on the Fairy-Grotto in the Odusseia</i> §11) occurs when the intersection nodes of these two occur at 0° Capricorn (for the node pointing towards the galactic center) and 0° Cancer (for the node pointing away from it). I was over at a friend’s house for the holidays and I noticed a copy of <i>Le Mystère des Cathédrales</i> on his shelf, which put me in mind of this alignment (as Fulcanelli seems to attribute it the Apocalypse, which he equates—<a href=#2may>in my opinion incorrectly</a>—with the transition of the world age from iron to gold).
-
-<p>Anyway, <a href=diary_2023.html#100177>the world gets blown up all the time</a> and <a href=diary_2024.html#129304>I don’t think it’s worth worrying about</a>. Nonetheless, I like math, and so I thought it might be fun to figure out when the arrangement would occur.
-
-<p>To do this, I looked up the dates and times of the winter solstice, and using <a href=https://www.astro.com/>Astrodienst</a>, found where the Sun was relative to the galactic node at those solstices. This year’s (07:37Z 22 Dec) is about twenty-seven-and-a-half arcminutes <i>after</i> the node, which means that the nice alignment happened fairly recently: since precession drifts about a degree every 72 years, it should have occurred around 72×27.5÷60=33 years ago, and sure enough, the 1993 solstice (20:20Z 21 Dec) was 15 arcseconds before, while the 1994 solstice (02:38Z 21 Dec) was 32 arcseconds after. Interpolating these gives a date of 17 April 1994 (plus or minus a week, given the resolution of the data) for the exact alignment.]]></description></item></channel></rss>
+<p>(Pindaros, <i>Pythian Ode X</i> “for Hippokleas” 29b-30, 37–44a.)]]></description></item></channel></rss>
